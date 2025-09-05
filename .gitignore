@@ -1,0 +1,125 @@
+# Build Folders (you can keep bin if you'd like, to store dlls etc.)
+bin/
+obj/
+publish/
+
+# User-specific files
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+
+# User-specific settings (not shared)
+.user
+
+# Build results (for other platforms)
+*[Dd]ebug/
+*[Dd]ebugPublic/
+*[Rr]elease/
+*[Rr]eleases/
+x64/
+x86/
+*[Aa]rchitecture/
+
+# Visual Studio 2015+ cache/options
+.vs/
+!vs/config/applicationhost.config
+!vs/config/
+
+# Installer logs
+*.install.log
+*. unins.*
+
+# Unit test / coverage reports
+TestResults/
+*.VisualState.xml
+*.testlog
+*.emulatorhost
+
+# NCrunch
+_NCrunch_/
+*.nCrunch*
+.*.nCrunch.*
+
+# R# is a performance cost
+_ReSharper*/
+*Resharper*
+ReSharper*/
+*.ReSharper
+*.dotSettings
+
+# Jetbrains Rider
+.idea/
+*.ipr
+*.iws
+*.iml
+
+# DocProject is a visual studio plugin, old and in the way
+DocProject/
+DocProject/*
+*.DSA
+*.SLA
+
+# ClickOnce
+publish/
+*.manifest
+
+# NuGet
+*.nupkg
+!nuget/*.nupkg
+nuget/
+packages/
+
+# Windows image file caches
+Thumbs.db
+ehthumbs.db
+IconCache.db
+
+# Folder config file
+Desktop.ini
+
+# Recycle Bin used on file shares
+$RECYCLE.BIN/
+
+# Windows Installer files
+*.cab
+*.msi
+*.msm
+*.msp
+
+# Windows shortcuts
+*.lnk
+
+# =========================
+# IDEs and Editors
+# =========================
+
+# Visual Studio Code
+.vscode/
+
+# =========================
+# .NET Specific
+# =========================
+
+# NuGet cache
+~/.nuget/packages/
+*.nuget.props
+*.nuget.targets
+
+# =========================
+# Your app settings (optional)
+# =========================
+
+# Конфигурация приложения (если используешь config.json)
+config.json
+*.tmp
+
+# =========================
+# Self-contained publish
+# =========================
+
+# Папка с финальной сборкой — НЕ добавляй в Git
+publish/
+JsonFormatterApp.exe
+JsonFormatterApp.deps.json
+JsonFormatterApp.runtimeconfig.json

@@ -1,0 +1,12 @@
+<ResourceDictionary xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+                    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+
+    <!-- Тёмная тема -->
+    <SolidColorBrush x:Key="WindowBackground" Color="#1e1e1e"/>
+    <SolidColorBrush x:Key="PanelBorder" Color="#555555"/>
+    <SolidColorBrush x:Key="TextForeground" Color="#dcdcdc"/>
+    <SolidColorBrush x:Key="HeaderText" Color="#ffffff"/>
+    <SolidColorBrush x:Key="StatusText" Color="#999999"/>
+    <SolidColorBrush x:Key="TextBoxBackground" Color="#2d2d2d"/>
+
+</ResourceDictionary>
